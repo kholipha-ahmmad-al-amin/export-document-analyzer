@@ -1,0 +1,17 @@
+{
+  "number": 533,
+  "name": "export-document-analyzer",
+  "title": "Export Document Analyzer",
+  "niche": "export document completeness checking",
+  "target_user": "export businesses",
+  "primary_skill": "Python document validation",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "python",
+  "kind": "python",
+  "workflow": "compare records and explain the largest drivers for export document completeness checking.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain export-document addresses export document completeness checking; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 54,
+  "workflow_index": 3
+}
